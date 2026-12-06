@@ -3,7 +3,7 @@
 // ==UserScript==
 // @name         69shuba auto 書簽
 // @namespace    Paul-16098
-// @version      4.3.0
+// @version      4.3.1
 // @description  自動書籤,更改css,可以在看書頁找到作者連結
 // @author       Paul-16098
 // #tag www.69shuba.com
@@ -528,12 +528,12 @@ class BookManager {
             console.log(labels);
         }
         labels.forEach((label) => {
-            if (Array.from(label.querySelectorAll("label")).some((label) => label.textContent === "更新")) {
-                const bookContinueEle = label.querySelector("div.newright > a.btn.btn-tp");
-                const bookContinueLink = bookContinueEle.href;
-                const BookName = label.querySelector("div.newnav > h3 > a > span")?.textContent;
-                const bookImgEle = label.querySelector("a > img");
-                const bookImgUrl = bookImgEle.src;
+            if (label.querySelector("em.bc-new")) {
+                const bookContinueElement = label.querySelector("div.bc-ops > a.bc-btn.bc-btn-read");
+                const bookContinueLink = bookContinueElement.href;
+                const BookName = label.querySelector("h3.bc-title > a > span")?.textContent;
+                const bookImgElement = label.querySelector("a.bc-cover > img");
+                const bookImgUrl = bookImgElement.src;
                 const push_data = {
                     data: {
                         url: {
