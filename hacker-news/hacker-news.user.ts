@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         hacker-news
 // @namespace    Paul-16098
-// @version      1.0.1
+// @version      1.0.2
 // @author       Paul-16098
-// @match        https://news.ycombinator.com/
+// @match        https://news.ycombinator.com/?p=*
 // @match        https://news.ycombinator.com/news*
 // @run-at       document-idle
 // @license      MIT
