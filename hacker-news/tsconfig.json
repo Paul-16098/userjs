@@ -1,0 +1,7 @@
+{
+	"extends": "./../tsconfig.json",
+	"compilerOptions": {
+		"mapRoot": "https://github.com/Paul-16098/userjs/raw/dev/hacker-news",
+		"sourceRoot": "https://github.com/Paul-16098/userjs/raw/dev/hacker-news"
+	}
+}
