@@ -1,4 +1,5 @@
-require('overseer').register_template({
+local a = require('overseer')
+a.register_template({
 	name = "just build (watch)",
 	desc = "Auto-saved from task: just build",
 	builder = function(_)
@@ -32,3 +33,5 @@ require('overseer').register_template({
 		}
 	end,
 })
+
+a.run_task({ name = 'just build (watch)' })
